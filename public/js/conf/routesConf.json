@@ -1,0 +1,47 @@
+{
+  "clients": {
+    "tableId": "#clientsTable",
+    "addBtnId": "#btnAddClient",
+    "modalId": "#clientModal",
+    "formId": "#clientForm",
+    "paginationId": "#pagination",
+    "endpoints": {
+      "get": "index.php?route=clients/get",
+      "create": "index.php?route=clients/create",
+      "update": "index.php?route=clients/update",
+      "delete": "index.php?route=clients/delete"
+    }
+  },
+  "products": {
+    "addBtnSelector": "#btnAddProduct",
+    "modalSelector": "#productModal",
+    "formSelector": "#productForm",
+    "alertContainerSelector": "#alertContainer",
+    "fields": {
+      "id": "#productId",
+      "name": "#productName",
+      "description": "#productDescription",
+      "price": "#productPrice",
+      "modalTitle": "#modalTitle"
+    },
+    "endpoints": {
+      "get": "index.php?route=products/get",
+      "create": "index.php?route=products/create",
+      "update": "index.php?route=products/update",
+      "delete": "index.php?route=products/delete"
+    }
+  },
+  "orders": {
+    "tableId": "#clientsTable",
+    "paginationId": "#paginationClients",
+    "endpoints": {
+      "list": "index.php?route=orders/index",
+      "create": "index.php?route=orders/insertOrder",
+      "update": "index.php?route=orders/updateOrder",
+      "delete": "index.php?route=orders/delete"
+    }
+  },
+  "dashboard": {
+    "getData": "index.php?route=dashboard/getData"
+  }
+}

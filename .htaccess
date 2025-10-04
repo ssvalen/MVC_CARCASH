@@ -1,0 +1,10 @@
+RewriteEngine On
+RewriteBase /Examen_parcial_progra4/
+
+# No reescribir archivos o directorios existentes
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Redirigir todo lo demás a public/index.php
+RewriteRule ^(.*)$ public/index.php [L,QSA]
